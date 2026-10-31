@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson · 责任与可控行动"
+  short_description: "Build a 责任与可控行动 using expert methodology"
+  default_prompt: "Use $mms-responsibility to build a practical 责任与可控行动 for my situation."

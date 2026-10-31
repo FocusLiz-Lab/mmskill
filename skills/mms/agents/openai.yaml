@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson工具箱"
+  short_description: "Mark Manson expert workflow router"
+  default_prompt: "Use $mms to route and solve my 价值取舍、关系与人生方向 problem."

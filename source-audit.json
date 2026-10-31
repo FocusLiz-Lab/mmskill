@@ -1,0 +1,213 @@
+{
+  "prefix": "mms",
+  "repository": "mmskill",
+  "creator": "IAmMarkManson",
+  "source_files": 390,
+  "unique_sources": 274,
+  "modules": {
+    "learning-map": {
+      "matching_sources": 112,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/250601 如何克服拖延症，已解决.md",
+          "title": "250601 如何克服拖延症，已解决",
+          "url": "https://www.youtube.com/watch?v=b77XuGU52To",
+          "date": "2025-06-01",
+          "sha256": "bcf3325e8381916fbf4db754f6b4a4c7df3259510bb8c6ac8781e61857350b41",
+          "chars": 85851,
+          "excerpt": "保持覺察，即你的 RAIN 方法：記住要 Recognize（識別）、Allow（允許）、Investigate（探究）以及 Non-attachment（不執著）於這些情緒。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260705 How to Build Unstoppable Confidence, Solved.md",
+          "title": "260705 How to Build Unstoppable Confidence, Solved",
+          "url": "https://www.youtube.com/watch?v=FuPe6ZfrgBg",
+          "date": "2026-07-05",
+          "sha256": "01d8e9812c33b3127fdee89fe475ec5f89057bc2793811e1d2d15ef849e2fae7",
+          "chars": 251873,
+          "excerpt": "Um, and then learning, the ability to learn and grow, like learn from mistakes, accept negative feedback is is another one of them."
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260401 自助，解决.md",
+          "title": "260401 自助，解决",
+          "url": "https://www.youtube.com/watch?v=i1TcY7yp4Us",
+          "date": "2026-04-01",
+          "sha256": "d01fc4db3c1fc53dd1d4df2cc9fa6ad674d27762d0432d0e7a1845bed9debeaf",
+          "chars": 44050,
+          "excerpt": "我们考察了肯定语、冷水疗法、水晶疗愈、“先吃掉那只青蛙”（即先做最难的事）、能量疗愈、“假装直到成功”（Fake it till you make it）、感恩日记、直觉决策、学习风格、冥想、迷幻药微量服用、晨间惯例、积极思维、高能量姿势、自助书籍整体、速读、情绪宣泄、可视化，当然还有意志力。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "roadmap": {
+      "matching_sources": 122,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251204 找到你的使命，已解决.md",
+          "title": "251204 找到你的使命，已解决",
+          "url": "https://www.youtube.com/watch?v=60tqqKllFH4",
+          "date": "2025-12-04",
+          "sha256": "b568ea5b51898814fdc48ac08bb61d742448c5ec8aad18338f3eb723a5ddd58d",
+          "chars": 88461,
+          "excerpt": "当然，我们还会讨论如何找到目标——甚至“寻找”这个动词是否准确，因为我们需要增加你在生活中体验到的目标感；探讨目标的重要性；分析目标如何随着人生阶段的变化而演变；以及所有潜在的陷阱和挫折。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/250601 如何克服拖延症，已解决.md",
+          "title": "250601 如何克服拖延症，已解决",
+          "url": "https://www.youtube.com/watch?v=b77XuGU52To",
+          "date": "2025-06-01",
+          "sha256": "bcf3325e8381916fbf4db754f6b4a4c7df3259510bb8c6ac8781e61857350b41",
+          "chars": 85851,
+          "excerpt": "对于播客大纲这种具体的事物来说，这很合理；但如果事情更抽象，或者时间跨度更远，而我只是在做一个小小的任务，我就很难将我正在做的事情——比如写一个句子——与我拥有的某个宏伟目标结合起来。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261007 失败，已解决.md",
+          "title": "261007 失败，已解决",
+          "url": "https://www.youtube.com/watch?v=OEKLtP4fj1I",
+          "date": "2026-10-07",
+          "sha256": "b22fcfc8d5e17d9c8b24da07b7b57079e114fe1e28ead5b3d36c012d816fc5c5",
+          "chars": 76954,
+          "excerpt": "这确实与过去40年里的研究高度吻合：甚至就在阿加西经历这些事的那段时间里，人们就已经开始按“如何定义目标的能力标准”来给目标分类，而这些大多出自80、90年代的研究，正是它们提出了这个框架，"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "values": {
+      "matching_sources": 130,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/250501 How to Find and Live by Your Values, Solved.md",
+          "title": "250501 How to Find and Live by Your Values, Solved",
+          "url": "https://www.youtube.com/watch?v=uvXdMPNhp9M",
+          "date": "2025-05-01",
+          "sha256": "7393909823265f6a6df07fbe87d2d9ddd61c2ddc3eb5387dd70f9a536fefaaff",
+          "chars": 236180,
+          "excerpt": "\" Okay So what's  the value here flatulence Flatulence is the value I'm deeply passionate about my flatulence Maybe  she values um you thinking about her a little bit I'm pretty sure she values her breathing Um  cuz that's what she always tells me She says \"I can't breathe."
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260902 找到你的人生方向，已解决.md",
+          "title": "260902 找到你的人生方向，已解决",
+          "url": "https://www.youtube.com/watch?v=XVCAHrdS6jc",
+          "date": "2026-09-02",
+          "sha256": "2a7cd348dbaaac267501cf95d565198f2935df91f0d8d8e5cf2a4cfced5546ba",
+          "chars": 81155,
+          "excerpt": "他非常推崇那种状态：你选择某种信仰，是因为你经过深思熟虑、经历过怀疑、走过了所有探索阶段，最终认同并接受了它，同时能够承受这种张力——哪怕你觉得这整套东西可能完全是扯淡 [ __ ]，但你依然选择去相信。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260923 无论做哪个选择，都能快乐.md",
+          "title": "260923 无论做哪个选择，都能快乐",
+          "url": "https://www.youtube.com/watch?v=gZsE5nsbuao",
+          "date": "2026-09-23",
+          "sha256": "dd32e00981b3e046e1e5541bf31c16140173353a892a2db7435df2c7ec7523df",
+          "chars": 19957,
+          "excerpt": "所以与其把生活中正在做的所有事情列出来、挑一件去承诺、去深耕，不如先挑出一两件你目前正在花时间、但并没有带来多少价值的事，先把它们砍掉，然后慢慢修剪，直到你看清最后剩下什么。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "responsibility": {
+      "matching_sources": 81,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260805 How to Get Lucky, Solved.md",
+          "title": "260805 How to Get Lucky, Solved",
+          "url": "https://www.youtube.com/watch?v=RttpeNc-UxY",
+          "date": "2026-08-05",
+          "sha256": "dbe8ff109816d9798992ab200dc0d23740a28d9059b674de5c62bca28f428250",
+          "chars": 236774,
+          "excerpt": "Accepting the luck that you can't control and then maximizing the luck that you can control."
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260705 How to Build Unstoppable Confidence, Solved.md",
+          "title": "260705 How to Build Unstoppable Confidence, Solved",
+          "url": "https://www.youtube.com/watch?v=FuPe6ZfrgBg",
+          "date": "2026-07-05",
+          "sha256": "01d8e9812c33b3127fdee89fe475ec5f89057bc2793811e1d2d15ef849e2fae7",
+          "chars": 251873,
+          "excerpt": "And because they they're high in narcissistic traits, they don't take responsibility for those struggles and they blame everybody else."
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251204 找到你的使命，已解决.md",
+          "title": "251204 找到你的使命，已解决",
+          "url": "https://www.youtube.com/watch?v=60tqqKllFH4",
+          "date": "2025-12-04",
+          "sha256": "b568ea5b51898814fdc48ac08bb61d742448c5ec8aad18338f3eb723a5ddd58d",
+          "chars": 88461,
+          "excerpt": "他是宽恕的源泉，宽恕我们所犯的一切错误、做出的所有糟糕决定，以及我们渴望推卸责任以逃避自身那些 [ __ ] 决策后果和恶劣本性、浪费潜能所带来的 repercussions（后果）。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "relationships": {
+      "matching_sources": 130,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/251101 成年人如何交朋友，已解决.md",
+          "title": "251101 成年人如何交朋友，已解决",
+          "url": "https://www.youtube.com/watch?v=yxxiOnMANb0",
+          "date": "2025-11-01",
+          "sha256": "72e96e18393920e7f3e1b3432e14130f286ece17667871bc0378b6d0065db807",
+          "chars": 92373,
+          "excerpt": "而在恋爱关系中，这种现象会以更戏剧化的方式上演：你会看到很多人陷入糟糕的恋爱关系、病态的依赖型关系，甚至虐待型关系，仅仅因为他们对自己的评价太低，心想：“好吧，我宁愿拥有一段糟糕、有毒的关系，也不愿完全没有关系，因为至少出于某种原因，有人希望我在身边。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260101 今年如何设定并坚守你的边界，已解决.md",
+          "title": "260101 今年如何设定并坚守你的边界，已解决",
+          "url": "https://www.youtube.com/watch?v=p1cz55T7nek",
+          "date": "2026-01-01",
+          "sha256": "a92b0e4381797f49ee503b86c2402921d139d829d1ccb5f0b32d6ce47521d618",
+          "chars": 81392,
+          "excerpt": "你的自尊很大程度上建立在“不被朋友比下去”上 >> 所以 >> 你在许多不成熟的友谊中也常看到这一点 >> 你知道的，我认为家庭关系或浪漫关系中，界限往往过于模糊 >> 太过开放、缺乏边界，但也可能过于僵化 >> 而在友谊中，我觉得大多数问题都源于界限过于模糊 >> 因为在友谊中如果太僵化，你们就只会变成普通朋友 >> 对吧，反正也不会成为亲密好友，跟对方走得太近通常才是更大的风险。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260520 糟糕的关系，如何解决——为什么聪明人会陷入困境.md",
+          "title": "260520 糟糕的关系，如何解决——为什么聪明人会陷入困境",
+          "url": "https://www.youtube.com/watch?v=Yru-7iow6Zw",
+          "date": "2026-05-20",
+          "sha256": "5157ce3eb44f717628587aa4c70ead9703b8e8ca04f5d9b314692e77b8b969e3",
+          "chars": 33855,
+          "excerpt": ">> 我们聊过……我忘了是哪一期，二月份的那期，可能是关于约会，也可能是关于恋爱关系，但研究人员确实发现，单身比处于糟糕的关系中更好，但处于良好的关系中比没有关系要好。"
+        }
+      ],
+      "status": "source_supported"
+    },
+    "meaning": {
+      "matching_sources": 115,
+      "evidence": [
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251204 找到你的使命，已解决.md",
+          "title": "251204 找到你的使命，已解决",
+          "url": "https://www.youtube.com/watch?v=60tqqKllFH4",
+          "date": "2025-12-04",
+          "sha256": "b568ea5b51898814fdc48ac08bb61d742448c5ec8aad18338f3eb723a5ddd58d",
+          "chars": 88461,
+          "excerpt": "但真正让“目的”、“有目的的生活”、“寻找人生目标”以及“带着目的生活的重要性”进入主流视野的，是战后时期，以维克多·弗兰克尔（Victor Frankl）、让-保罗·萨特（Jean-Paul Sartre）以及随后出现的一些存在主义心理治疗师为代表。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260902 找到你的人生方向，已解决.md",
+          "title": "260902 找到你的人生方向，已解决",
+          "url": "https://www.youtube.com/watch?v=XVCAHrdS6jc",
+          "date": "2026-09-02",
+          "sha256": "2a7cd348dbaaac267501cf95d565198f2935df91f0d8d8e5cf2a4cfced5546ba",
+          "chars": 81155,
+          "excerpt": "我们将围绕基尔克果的这三个阶段构建整期播客，深入探讨每个阶段的要求、人们如何陷入其中、如何走出以及如何过渡到下一阶段，从而让你最终处于一种拥有强大且有意义的人生承诺的状态。"
+        },
+        {
+          "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251215 寻找人生使命、更优地失败与AI未来.md",
+          "title": "251215 寻找人生使命、更优地失败与AI未来",
+          "url": "https://www.youtube.com/watch?v=EATx9mFoPUI",
+          "date": "2025-12-15",
+          "sha256": "ff9f954929805699cf6e9c1f872e6cfb2f5f1ea448ccad7eda0f5d92cc8eea0b",
+          "chars": 25709,
+          "excerpt": "首先，我要向所有收听者、所有坚持听下去的人、所有听我和德鲁喋喋不休地谈论晦涩难懂的 13 世纪哲学家以及 20 世纪 50 年代行为实证研究的利弊的人致以巨大的谢意。"
+        }
+      ],
+      "status": "source_supported"
+    }
+  },
+  "policy": "One source per video ID/article URL; complete Chinese preferred, English fallback; speakers require verification.",
+  "gaps": [
+    "Automatic topic matches are a navigation aid, not proof of a doctrine.",
+    "Interview speaker attribution must be verified before quoting a named person.",
+    "Initial library contains bounded source excerpts, not AI-distilled conclusions."
+  ]
+}

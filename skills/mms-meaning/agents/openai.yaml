@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson · 人生方向与意义探索"
+  short_description: "Build a 人生方向与意义探索 using expert methodology"
+  default_prompt: "Use $mms-meaning to build a practical 人生方向与意义探索 for my situation."

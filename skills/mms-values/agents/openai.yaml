@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson · 价值排序与取舍"
+  short_description: "Build a 价值排序与取舍 using expert methodology"
+  default_prompt: "Use $mms-values to build a practical 价值排序与取舍 for my situation."

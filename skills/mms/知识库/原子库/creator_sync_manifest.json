@@ -1,0 +1,12 @@
+{
+  "after": 303,
+  "unique_sources": 274,
+  "extraction": "ckw-initial-source-v1",
+  "files": [
+    {
+      "file": "atoms.jsonl",
+      "bytes": 365242,
+      "sha256": "b7a49a6d40718e0c0cd9cb30fc4b952abfe05539e6fcbd8177171b32b257590b"
+    }
+  ]
+}

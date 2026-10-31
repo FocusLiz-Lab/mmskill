@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson · 关系沟通与边界"
+  short_description: "Build a 关系沟通与边界 using expert methodology"
+  default_prompt: "Use $mms-relationships to build a practical 关系沟通与边界 for my situation."

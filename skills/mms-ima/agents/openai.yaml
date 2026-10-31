@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mark Manson IMA Bridge"
+  short_description: "Retrieve IMA evidence for expert workflows"
+  default_prompt: "Use $mms-ima to retrieve IMA evidence and continue with the right Mark Manson workflow."
