@@ -1,0 +1,810 @@
+{
+  "extraction": "ckw-collected-semantic-v1",
+  "sources": {
+    "https://www.youtube.com/watch?v=c3uoyCNIa5c": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/201115 如何擅长感受负面情绪.md",
+      "sha256": "bebb35bf7b5c47477d67f2667d41093e5747e371088c055cdfba6d4c240efe11",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Pcsgl7uKZUU": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/210515 三步停止消极思维-译文.md",
+      "sha256": "6b2309b4d32c785cb54b50a24ce134647e10552b53bf3c0613e5ef3184b13cf7",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=F21ujn_6YSA": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/230723 I Solved Her Life-Long Anxiety in Two Weeks.md",
+      "sha256": "50fea265ec9da92cf89e7a5b86a8df7bd8b259ab1a358b462ec3daa7e9afa947",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=pZXzLN2miq8": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/231218 Exposure Therapy- How to Overcome Any Fear.md",
+      "sha256": "44cd9125e484c78aa3175998af68d2efae6ec03cc1ff2c73ffbeba05aab4f7be",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=g6uO0y192jE": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/240623 22 Reasons Why Your Anxiety Is Lying to You.md",
+      "sha256": "fd2ee3714088a2b1aed34508e350ff40f9f8f7ea7428a1bbe3fedfe97bb8abce",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=hqMh33ft1Pw": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/240714 How To Overcome Your Demons.md",
+      "sha256": "c8995ec1e57938060653ea0da51daa114630a8e52d2b1ab76d7d33d3af080eb0",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=MtWhTAWo5Fg": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/250316 3 Questions that Determine 99% of Your Happiness.md",
+      "sha256": "ee1154a08c6a10f817c7de60a064ec5cd4b5775a46844daae6f367a0737e4b69",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=OBg5sEmRDPc": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/250701 如何管理你的情绪，已解决-译文.md",
+      "sha256": "ea261dacadec281a4582a0e8fcc0b153fb1aad57f2d07a99e1a2b2962456725f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=Wk5jLJcrrM0": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/250801 终于学会让自己快乐，问题解决了.md",
+      "sha256": "5b33ebaa1c9def7450234c3371308a0614fbf4fb39db7ddf8bbe1549d2b35603",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=0M9b8bi6ApQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/250901 如何放下羞耻感，已解决.md",
+      "sha256": "61cca2910001eb1934a0d2db5439b8bb272238eb27c3da119722ad0e595c7858",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=LG4N8-J1iQk": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/251001 如何变得坚韧，已解决.md",
+      "sha256": "75a7f9598d90e42615e0e2e9f6ffa1d6ae8a87b3e40f6f105a39e9e065cb12d3",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=re465UKn9tQ": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260318 冥想，已解决.md",
+      "sha256": "7a9d529d08eef06a4db4977f97bb0fc25941dcf71c537b8877d49996245a2daa",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=oHJ8NyhSU6g": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260506 克服焦虑，已解决——我们评估了17种方法，只有5种有效。.md",
+      "sha256": "0dd392abc98c1c826674cce3a3ccb48f3444b45b6a32541d513fb10af64babf4",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=wwJ1mRCWNKo": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260614 20 Years of Therapy Summarized in 13 Minutes.md",
+      "sha256": "f6e866db95bc7dcd146aa3188a003d194bf7ca9ac23d4d4298c921e17bff84de",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=gZsE5nsbuao": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260923 无论做哪个选择，都能快乐.md",
+      "sha256": "dd32e00981b3e046e1e5541bf31c16140173353a892a2db7435df2c7ec7523df",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=1A1c-QIh31Y": {
+      "source_path": "youtube_transcript/❶ 视频转录01 情绪管理、焦虑与心理健康/260930 为什么你最理想的生活应该感觉-不理性.md",
+      "sha256": "86e86aedef3003e14a091e8327c469f8c3c2b63c4333342986012950bf95c85e",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=NK-rIVi4nLI": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/210520 停止在意他人看法的简单技巧-译文.md",
+      "sha256": "2dd491d1e13400e701703c60dece39beca2f85561cdf2c2626b3411a78b83875",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=juPtFTifgvM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/210916 如何成为房间里最自信的人-译文.md",
+      "sha256": "1b532fa62375703e1117408a8d3c30171eaa9d2a241dee8850e1358a0ea7704d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=sV4fYBpdFY0": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/250528 When Too Much Confidence Backfires.md",
+      "sha256": "7411d7462e521b1666364b8cbf96ddce13479f19d8a2a861d2cba6cf19c89b3b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=IOtoGBY9Uvw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/250921 如何打造令人畏惧的坚韧心智.md",
+      "sha256": "a0e6b8cd45a96d23fa5a34007b4b88deda03c3a6506552ad8e6ccc978161c80e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=VnpBLHDlgEE": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/251115 如何停止与他人比较.md",
+      "sha256": "c4053be5cdf3818bc5887dd575f1e0bb9fc7f2d3e330a6557389ff50fffd2aff",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=9RGFp0cNRkU": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260115 如何平息你的自我，已解决-译文.md",
+      "sha256": "23ce399a33a809f7a66b3933b62f18fa492792cb0df780e91a8a36c7cff02846",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=YmaxNULKZMo": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260222 The Best Thing About You is Also the Worst Thing.md",
+      "sha256": "c67845e1d29a1a71ad48cdc4fa8dcf188c6482c2e5dccdd22bc1cefce6865d64",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=poWkXibwfDw": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260701 毁掉你人生的心态建议-译文.md",
+      "sha256": "da39e44850029e7503a046567e8bc69119b9e7a58ac235d2d7a63143443c01e5",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=msK9tTn_sKM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260701 真正造就不可动摇的自信-译文.md",
+      "sha256": "a90f8c8f4f915db43491b2374cfc900800d4f99f5edf61fa780ce0a8ba23324d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=n4rq8ejNNhM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260702 Why Knowing Less Makes You More Sure.md",
+      "sha256": "c116067cbb3fcf61cf2443488f426a582fa09348556c46fa453903525b40df70",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=aasqsx2cGB8": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260702 为什么懂得越少反而越自信-译文.md",
+      "sha256": "3e326aa68f2aea784dd5d0bd8a6cb259215d8988b6ec260e240639009fb2cd6c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=C8vVzIKl4hM": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260703 为什么你看不到自己的价值.md",
+      "sha256": "e68c2966c9bdce11856203dd12b98e8cd1086eafb28738a07dd7d2738cccdb11",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=FuPe6ZfrgBg": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260705 How to Build Unstoppable Confidence, Solved.md",
+      "sha256": "01d8e9812c33b3127fdee89fe475ec5f89057bc2793811e1d2d15ef849e2fae7",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=oqYTyxp57Bc": {
+      "source_path": "youtube_transcript/❶ 视频转录02 自信、自尊与勇气/260830 为什么-自信拉满-反而让人更不自信.md",
+      "sha256": "368287de7b3840a6338d2d987aca0bdc869418e45601ffa95ca60a05b3f10728",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=nxQYKNqZB70": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/230414 The Best Relationship Advice No One Tells You.md",
+      "sha256": "8887433ee8df349e05ed2802fea4b03d6ddfe0aff342967368f6c3bdb3e45578",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=y3M2vkyG3w0": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/240324 Brutally Honest Advice for Young Men.md",
+      "sha256": "a2fd9912f39ad1824c50a5fefb491471bb9e37b638889bc52231c9398098e44a",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=yxxiOnMANb0": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/251101 成年人如何交朋友，已解决.md",
+      "sha256": "72e96e18393920e7f3e1b3432e14130f286ece17667871bc0378b6d0065db807",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=p1cz55T7nek": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260101 今年如何设定并坚守你的边界，已解决.md",
+      "sha256": "a92b0e4381797f49ee503b86c2402921d139d829d1ccb5f0b32d6ce47521d618",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=_8AjuhTEHG0": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260204 约会已解决：为什么找到“对的人”如今如此艰难.md",
+      "sha256": "f9dc791932303197ae64de3133f87554bc0d6bd79e8b63f49336b12ab61b7d7e",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=6ZV8YReYA6U": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260218 Romantic Love, Solved.md",
+      "sha256": "91dd72e6a0f9cb8f151f43a6c9e916188307a4b855f3dd0dd02ff273b11895cf",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=2tg_cXqYQXk": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260429 解答你关于恋爱、自爱和游牧生活的疑问.md",
+      "sha256": "46502a1bbbd6744e38de94be64131d300e77a525de4e5e04e72a7fa79bea299d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Yru-7iow6Zw": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260520 糟糕的关系，如何解决——为什么聪明人会陷入困境.md",
+      "sha256": "5157ce3eb44f717628587aa4c70ead9703b8e8ca04f5d9b314692e77b8b969e3",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=QiQCKLRsqHM": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260726 Why the Strait of Hormuz Explains Why You're Still Single.md",
+      "sha256": "3353e5cb2d25a193da0a1859d3c8ed1eb648096dbe164a9c5813d38916be62f1",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=kHr3RrRTGBw": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/260816 22年的恋爱建议，11分钟讲完.md",
+      "sha256": "9437c7ebb582f4c5997c495efec4ac0fb9650f86ed618b5b9962069184a449a6",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=o09f32jMB6o": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/200531 人生的四个阶段-译文.md",
+      "sha256": "d697e8ec4d66ab859a1ed8dbf16a46cf5f13d265bb8c3b77909c2a0c09483a9a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=SiRw1kq5NkM": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/201122 你的人生应该做什么-译文.md",
+      "sha256": "745130d35c4d6ae6fec2cd3b6a90957392fadadd1548861d5ea43efe43feae32",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=eKCM9zkCJ5o": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/210603 找到自我身份的五个阶段-译文.md",
+      "sha256": "bada0fbfff1028ee75627c24c24c5ddc95ae0fd37fbef2641b4529ee5b00e613",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=PQVL_0Rp8AU": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/220106 如何找到命中注定的自己.md",
+      "sha256": "240f0b145023c9a467f5756bd81ba33dba81efa84a70d5ae221f9f4b8d781eae",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Y2M2Dgmm958": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/240331 生活中令人不适的真相-译文.md",
+      "sha256": "9865aa7cef5c47b13b21f9c27224b00f8ed8ae989ddff68c2b30f0f6cc2c8d70",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=uvXdMPNhp9M": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/250501 How to Find and Live by Your Values, Solved.md",
+      "sha256": "7393909823265f6a6df07fbe87d2d9ddd61c2ddc3eb5387dd70f9a536fefaaff",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=411yMnGP5Og": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/250608 为什么你感觉生活如此停滞-译文.md",
+      "sha256": "8f8c04e3cc693f8b7c51531586ab8bbcd72f24e61f80b2280c62de540466d41b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=spgIHt1RoCw": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/250824 Why You Feel So Lost.md",
+      "sha256": "d3ef1246d28ac31e68d9546c0ed4732740ee0cd870063a68e60008ac1884c29b",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=60tqqKllFH4": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251204 找到你的使命，已解决.md",
+      "sha256": "b568ea5b51898814fdc48ac08bb61d742448c5ec8aad18338f3eb723a5ddd58d",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=EATx9mFoPUI": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251215 寻找人生使命、更优地失败与AI未来.md",
+      "sha256": "ff9f954929805699cf6e9c1f872e6cfb2f5f1ea448ccad7eda0f5d92cc8eea0b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=ICTgC1RDhng": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/251221 You Were The Smart Kid... So Why Are You Lost-.md",
+      "sha256": "174188d0c234ffc4b0d96becbe3969991f4176d2c2faaf89d0ff630f99901f60",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=d8SCax7RiJc": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/260308 How To Change Your Entire Life In One Day.md",
+      "sha256": "8b382e179707a27a156570e387f064acfc9851c634d54570e64b20ee37938246",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=jfh_mmW73ys": {
+      "source_path": "youtube_transcript/❶ 视频转录04 人生意义、价值观与目标/260415 要不要追随你的热情——已解答.md",
+      "sha256": "d6f3c62b11541fc2b1fdd1c56d523bb87402a77373f18c55df88f862e1a2865c",
+      "atoms": 79
+    },
+    "https://www.youtube.com/watch?v=CmCFm3GNNNE": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/200510 Why We Do The Things We Hate.md",
+      "sha256": "d956c17385ec21f5eabcd61b5d2ede94f20e3cb8344201b92f30a9732cdc2011",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=vsW0UFOMJxY": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260603 If You Want A New Life, Watch This.md",
+      "sha256": "d61d288ad6fe39f6403337d2075b78681022fcef2770c09dd3f1f773fff36331",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=ozbq3TIOGf8": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260603 想要新生活，看这个.md",
+      "sha256": "c57b6500851d5e9ffb9bdbb8c0fd76ff8125a66f9fdab410ee646a2a852c1228",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=H1bKw_b93d0": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260606 你无法改变性格的真正原因.md",
+      "sha256": "570e098cc6a4c942427184f52e22c733fe0469232e12ae60fdedccade60675ce",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=78fzvH_e4ic": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260610 那些暗中掌控你生活的隐藏习惯.md",
+      "sha256": "9798b91a3316ccb6932496dcc480810e316e11c0c8153904b90a29c3bb0c3d8d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=-6TNOYEgF2k": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260616 意志力耗尽时会发生什么.md",
+      "sha256": "574f4af395e114877d597945e28547d78112a9d659d6e218aa73d52fce967abe",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=nGv2qm2g77I": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260619 一夜之间改变生活的人的心理.md",
+      "sha256": "80a5198bf04bdc65becaf5655eecfb356d817b8829cd0afff31e33f2a54088bc",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=s-icJTAc5gQ": {
+      "source_path": "youtube_transcript/❶ 视频转录05 改变、习惯与行为心理/260802 30多岁后，这7个意外的习惯彻底改变了我的生活.md",
+      "sha256": "b20143423cc09900d7fa258a7a5396fafa53f2d6da153435128d1e73e5a9a1e6",
+      "atoms": 11
+    },
+    "https://www.youtube.com/watch?v=QllKrUi_fy4": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/200725 注意力饮食：提升专注力.md",
+      "sha256": "1aa8ce1fa1a3181a61a9c29c40e9112e04453a9c827c800278111e0cdf8b7252",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=-Feev1ZK6L4": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/240107 如何像追债一样战胜拖延症.md",
+      "sha256": "3cfc2e2819c06da849a37e16047b9d56f9b9a0cc487a77a83d0cd535067e8378",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=hw2clzJWdV0": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/240811 5 Productivity Principles I Use That Actually Work.md",
+      "sha256": "bc630c64686653d6d4c937daa6656917bbfb4d27332f5dd27a290eb8307db3b3",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=4KlNgXg25C8": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/250511 Why Nobody Can Read Anymore.md",
+      "sha256": "ba84f8361b86d0b623939f35e536eddc68209177ea96653aaf29c7e6cfae42f8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=b77XuGU52To": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/250601 如何克服拖延症，已解决.md",
+      "sha256": "bcf3325e8381916fbf4db754f6b4a4c7df3259510bb8c6ac8781e61857350b41",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=gTOIh2bxN1s": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/250615 Your Morning Routine is Overrated.md",
+      "sha256": "0b0791e3e0c014691b2f3b4cc445690b8f6ffe2a2bd6e4d54b394a50848a79be",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=gvCbLCH_XR8": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260304 How to Focus, Solved.md",
+      "sha256": "85d735d9a32861d14da290ddf0eb0f825cdfd9c9d9147f8b130d44d99de1f34c",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=OngYnjfKqd8": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260426 You're not a perfectionist. You're just lazy....md",
+      "sha256": "da89e4ab5c00050acdfd3a7362e73a11d132792398f067f0b19164b293d37000",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=-YMwReTDHOQ": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260712 Discipline Is Giving Yourself No Choice.md",
+      "sha256": "80fabaebe10ef6e5748eccb35d1427f68ca83c2904b05861171179fb3a84763a",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=XVCAHrdS6jc": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/260902 找到你的人生方向，已解决.md",
+      "sha256": "2a7cd348dbaaac267501cf95d565198f2935df91f0d8d8e5cf2a4cfced5546ba",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=Ey1g-imraNs": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261011 想终结「脑腐」，马上看这条 （备选：如果你的脑子正在腐烂，现在就看｜治好「脑腐」，就趁现在）.md",
+      "sha256": "bb03c33062af017d5fe86a170cdc15d95b4110f5a9efafd3540ae95dece22204",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=AawQ8YDRZv0": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261014 失败为什么教不会你任何东西.md",
+      "sha256": "12b1e93fd321894970f134befe9c7edb59c5d20604e8a2fb82144c6997b1d224",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=IcWpq_FPFHU": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261016 你那200 万年前的大脑，正在如何毁掉你的人生.md",
+      "sha256": "c17a50202e2f288d2d6c6348e0b41a9de1fac9e71c07341dc26ce6cc84b21e34",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Vjo1aobrCtc": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261018 万物都在烂化.md",
+      "sha256": "8e989c84329a5dffce1fecfe7d61477e773e0faaf68daf0ca5d412a91239bd55",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=J4quvs9OiGM": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261025 如何不再太在意别人看法.md",
+      "sha256": "4a52c1553335b91cc4b4f75b626e5d09771d563b0df0a5778e496cb2c6ead3c0",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=CQ58nAjr9cI": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/201218 如何停止做出愚蠢的决定.md",
+      "sha256": "437e193e8d85f922dd3538afdb03714da2f446a7e12aba66f23146817ede1445",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=qJ8aRl1UNgw": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/210113 为什么你应该少发表意见.md",
+      "sha256": "d31f00cc0e206a488ffd3b6dc4c6a8ee7f6bfcdc17ef3b1c0e64f0c53f41ad93",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=9SjCCzs7b3Q": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/210805 15 Paradoxes That Will Change Your Life.md",
+      "sha256": "1ed9bef8944b24fa6617769b0310386a7f979afe812391b809557e5e9a317978",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=QOEU34XHO4c": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/220210 How to Challenge Your Own Beliefs.md",
+      "sha256": "3857c84e61de324ae20891e10cd41ab7fb69fc2b03f411ab83616e4d79f0f368",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=TT81fe2IobI": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/221012 Why Stupid People Think They're Smart [The Dunning-Kruger Effect].md",
+      "sha256": "2fd1cece365e81e3ae1e58653b11a2e7cd71e265e02882eae4e864b9faeef404",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=MF7RzKFMuT4": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/221029 How to Get What You Want By Letting Go [The Backwards Law].md",
+      "sha256": "4c329bc6f7cef4f12b8b6dd40ccf34023ba7a32f05cb0cd9b9d0865d031607c4",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=_ZJpU43NA0c": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/230319 How to Get Ahead of 99% of People (Starting Today).md",
+      "sha256": "e39dcefcd212b66b7fee733fa64b32326c3059960a1ddf2e951ccd9e4f71b9f2",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=Nxy6SIM11sA": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/240825 Life is a Video Game, Here Are the Cheat Codes.md",
+      "sha256": "25b97847bf8d94cec15421279bb1fa96b8b91ac53bb11466273cecbb87743d61",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=dqs8D3xfxsc": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/250518 Intellectuals are F-cking Idiots.md",
+      "sha256": "cabe3479ee1059bb02913ba95ed38c2eae179c5ccce35862152506bbb9f773a6",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=GFNkv1Akbr4": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/250727 How Being Smart Can Ruin Your Life.md",
+      "sha256": "3d186ac1f9534dcb12c7dd15c6016f15dee9ddaa7cc8897b0987ce93461e33fa",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=nQY3-VGTXpk": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/250914 Why the Worst People Are So Successful.md",
+      "sha256": "bfeb83ca6b9c5a2898e60ba851a5ab688e06c3f71f7925f35bedb582884f32d3",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=yuz9hEESVok": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260517 The --Everyone Is Twelve-- Theory.md",
+      "sha256": "48a5f4920312bdbf6add92fbe6b9d8cf71271d51c5b8e56ca3c947134d7d0a33",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=RttpeNc-UxY": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260805 How to Get Lucky, Solved.md",
+      "sha256": "dbe8ff109816d9798992ab200dc0d23740a28d9059b674de5c62bca28f428250",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=gMynmU0owYc": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260809 How to Increase Your Luck in Life.md",
+      "sha256": "e483e4e747da7108fed8844bce98a6a5fb52cae2d6efffe4b6967fd9bdce2bc5",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=-rKZe8TEOik": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260809 如何提升生活中的运气.md",
+      "sha256": "3a572433d4148254ca1b694a677fafdc793edf7cec9479bb5013f9c918eb559f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=JXysAOdsyV4": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260819 How to Get So Lucky It Scares People.md",
+      "sha256": "463d53bc5987ca57ec399efa0de35669db9f85fa1ec41c3623f5b481a405c07b",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=cp2X0ihF4Zg": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260823 How to Make Better Decisions (ft. Annie Duke).md",
+      "sha256": "e1697882d6065bc9173f14d6294dcafb47c8bc03b53a49b34929be6c8d0f41ea",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=UDO8FWVDR5g": {
+      "source_path": "youtube_transcript/❶ 视频转录07 成功、决策与认知偏差/260826 如何创造自己的好运（从今天开始）.md",
+      "sha256": "0557ae2be4b6c5dd43c90dae0955a04e775ef9710318a40d3f5557305ebda843",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=srmtGrEIYBs": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/200517 如何变得非凡（或不）.md",
+      "sha256": "cd98d0b984aaedd4bf545bb7d3439698d48499f63737bf4bf6a2e4df71e0cff0",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=kDqQGogavmY": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/210121 培养这5个特质，让你受益终生.md",
+      "sha256": "558a665afcf9f8e47f12691a5355039132809686d7cc6e71cb36f37fcf2a7291",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=0IZ7x8Wozuk": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/210211 Mark Manson Answers Questions On Happiness.md",
+      "sha256": "cccb96305292c82a31c88fa56109cd4be25d001d0ec629d841f6d884c2ca8cac",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=XTkNe4RL6lw": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/210218 Self-Improvement- 3 Steps to Becoming Great at Anything.md",
+      "sha256": "7b7245e352f7d555fcdd942bee516d180df084e6c4a52b9be0c2345a9eaa0cb8",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=Xq6xkWbKi2Q": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/220317 How to Deal With Any Life Problem.md",
+      "sha256": "5ff51dbd5329f23a83c4efcb254cf1b3bff7455e7e8702741873ac6a6a29177f",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=ueDus1n3t0A": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/220929 改变一切的三个残酷真相.md",
+      "sha256": "694aa6de7dbb32a0f3e049be1ba98542db110cf220053f788a9be7e3ef92602f",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=DPQa0Ag85SE": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/230503 How to Be Miserable and Ruin Your Life.md",
+      "sha256": "d19d4ded94583537b348723e5444fd0e99233924e71f6b4104e3ebebfc6e90b1",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=pIX_FwIoFPo": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/230514 Everything I know at 40 that I wish I knew at 20.md",
+      "sha256": "42e39e342e025aeaf3a9d5a746d61e9bf0f32070468107e607508f1f1fe94b87",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=XRXWpilGpyg": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/230813 10 Simple Actions That Unf-ck Your Life.md",
+      "sha256": "7ea43b4fabce1130100d5dbd6c5a86179e606a8381e3b6745dc50369dd7154dd",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=zhjuqTGMaAs": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/231112 5 Life-Changing Levels of Not Giving a F-ck.md",
+      "sha256": "bf08462b475b216981a489f0b4619bc60483e2c7766a60a8b96ce953848e1446",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=lwmVAWXQyY4": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/240309 40 Harsh Truths I Wish I Knew in My 20s.md",
+      "sha256": "99ff88ed6c318bf4e488bdb879292d7e7a7510eedc38a2617ac94836134bd4b3",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=lt4PDiCjSxg": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/240609 What Doesn't Kill You Makes You Stronger.md",
+      "sha256": "4e95b5e38b11ef400799ec841659a554e9c116eb72a2bdff9d33a5088e34d14f",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=mnzfsTkeIxM": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/250330 别尝试：查尔斯·布考斯基的奇异人生启示.md",
+      "sha256": "1ae1db622e42cef9262f28fc3b4b4b95c786e121bb5c09c61b5f39a55a80d915",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=pRpbwMLxAyg": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/250712 The One Rule for Life.md",
+      "sha256": "acfe6e50ff1f469229d8a8ae705ad0cdb3ac755dbf154c26a1e6237fb1d23f61",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=3P9ySy8Z9ow": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/250810 14 Brutal Truths I Know at 40 and Wish I Knew at 20.md",
+      "sha256": "68c3cc29024669fac199e9fa76159181a09d4089c94902ebf21e8b7a829f5c3e",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=9wDbXczf7Zg": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/250907 How to Be Better Than 99% of People.md",
+      "sha256": "d7f489c58e434fedd9bd26d37dd4ac70abd5e139082aac5a86f63edc475a947b",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=_ahTP_Zn7nU": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/251005 我41岁了，如果你30多岁，一定要看这个….md",
+      "sha256": "88fdbd562e22bd2f82dea2987dbd153392955c09aa6291c172125b944b1ff99a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=4Jgu4DRVxFU": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/251026 Life is Short... Here's How to Use Your Time Well.md",
+      "sha256": "45a244eeea42786fd9b3735fc03e485d263df402a1321e6ebb0311091ca44190",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=BLp8JaIEnTM": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/251123 一夜之间改变他人的人生.md",
+      "sha256": "6bcec62164980eebca5e3bee402fafec64504b972ab3a8ae61ca4d36ddbc812d",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=zmQPMsFqF9w": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260111 How to (Finally) Grow the F-ck Up.md",
+      "sha256": "799cc96b04a6659470c61be7ea223ca9623d805684eba634465336ff3b03b7c4",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=hXgLk4TnAlM": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260322 我42岁。如果你30多岁，请观看此视频。.md",
+      "sha256": "7d04743cf1b05ef99e598f19f832e61e8d2086a74b726c92367c0063c8a23fab",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=rCVSg6Ex2Mg": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260329 Give Me 17 Minutes and You'll Never Give Another F-ck.md",
+      "sha256": "77ccad97b666287e83dbe128a5de0a6158d06325770623c8f5c7fcb158cd077c",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=i1TcY7yp4Us": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260401 自助，解决.md",
+      "sha256": "d01fc4db3c1fc53dd1d4df2cc9fa6ad674d27762d0432d0e7a1845bed9debeaf",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=jjBzx4yQ4to": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260621 Life Advice That Sounds Good But Will Actually Destroy You.md",
+      "sha256": "2cc6dbea422622c0c461f5c0ec500744ec6efd98175ac0f17cfc563b4d3970a1",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=15z1-j689jU": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260909 为什么最自由的一代人却如此焦虑.md",
+      "sha256": "c247921a5673ce49c9f5375f30919dc1d23e3248bfa0d3514c2832040590ed8d",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=gFKS1t1tyUI": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260913 那些不在社交媒体上发自拍的人在想什么.md",
+      "sha256": "733aa7afb0648b830d9662db3e151bd529c3d9219502fdcf850bfffb399ccc90",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=e4EE71qghZ8": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/260916 正在毁掉你人生的多巴胺陷阱.md",
+      "sha256": "8b9d6aca27667dde6798f5a4e94cb00abad2fb54fe4adb090542837318b75686",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=OEKLtP4fj1I": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261007 失败，已解决.md",
+      "sha256": "b22fcfc8d5e17d9c8b24da07b7b57079e114fe1e28ead5b3d36c012d816fc5c5",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=As2WKQfdsyA": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261021 如果你觉得自己是個廢物，來看這支影片.md",
+      "sha256": "86762aa5b1ed3384d39ae3ed8cecf3cf379b7a9133736769a6d66a05ba7b7eae",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=eYwL-g9mIcI": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261023 为什么赢了的感觉，从来不是你想象的那样.md",
+      "sha256": "ea05901b1ee3f31e261dd9952324307fc603084894a4a114a085818603d85224",
+      "atoms": 26
+    },
+    "https://www.youtube.com/watch?v=Xgn4yEbVyuk": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/190513 一切都被搞砸了：一本关于希望的书.md",
+      "sha256": "df6d8bfd0310ca1e068a6d5e1153fdc2481436d023290955a9b214a00087a04e",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=lz8sUiXAnbs": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/210304 《不在乎的微妙艺术》——作者亲自总结.md",
+      "sha256": "e3b6a9f182f1db1970a4ac49eb6bb4d493fd89bb6aa7fc854ec815920eafadf1",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=9-xTH7r_QNQ": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/220512 14 Amazing Books Summarized in One Minute (Or Less).md",
+      "sha256": "334231734df5754bb1291f1c46581df2dfa104bb14cec85a6fd4cb81d34728ac",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=9EmLbOJZULU": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/221206 The Subtle Art of Not Giving a F-ck - Official Trailer.md",
+      "sha256": "673e3deecd152980657b833c22f87040dfa1f8f0c9f0da0fbaa25d7319c8a847",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=hQB3viVFhPA": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/230128 为什么自助书籍被高估了.md",
+      "sha256": "45c8f41f7abcbde9761692f6fbd6621b103f6f71e5194962a72b1e7f011aab64",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=7kwqWgXzHvc": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/240218 33 Life-Changing Books Summarized in 20 Minutes.md",
+      "sha256": "b203509d7f7034aa36d55bdaf26aaacb8399def28687d894f737f6a91ffb2e9d",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=xrAsBqeE8tk": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/240728 9 Books That Will Make You a Smarter Person.md",
+      "sha256": "44c24f060adb180dec2c55a9fe5b8a22b0ecd3f5d4aa37246296553494bb45ba",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=4SX0hW8COuQ": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/250622 14条鲜为人知却改变人生的名言.md",
+      "sha256": "1fab420e83e8dee59beee2ed090875a043566d61c7d7d5963f1a7fec327c8cac",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=3-pBWqbbmEA": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/250817 22 Life-Changing Books Summarized in 28 Minutes.md",
+      "sha256": "7d6edd93e57f8a137c64dd7140f56c0a672309f8750d32b59a4b9e8ff21eb03f",
+      "atoms": 4
+    },
+    "https://www.youtube.com/watch?v=HvEg37B4DU4": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/251015 斯多葛哲学（Ryan Holiday 主讲），解析.md",
+      "sha256": "359e273dd85914c88ba92fb00ab6f2c88808e9b5269aeb3f862a78d02d1ce2eb",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=88-q3TIwdnA": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/260208 Exposing the Biggest Self-Help Scam in History.md",
+      "sha256": "5ab32cf58a4745a7a2431b84c87ae76ba01b282b8b809ab269636f9d6bb890b5",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=qKkD5hEHkkY": {
+      "source_path": "youtube_transcript/❶ 视频转录09 哲学、书籍与思想/260419 14本改变人生的书(不是成功学类).md",
+      "sha256": "c6cdb18a28aa52f70c7c2323aea4f18843755dea2656da4738c1776ef4411ecf",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=tOuUgGWLYa0": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/230330 I Quit Drinking Alcohol... But Did Not Expect This.md",
+      "sha256": "3f5205ba72c531c6259e34075c2a038c7fbaea33f12687a01f3a0e0103efd352",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=JCnvVaXEh3Y": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/240121 How South Korea Became the Most Suicidal Country in the World.md",
+      "sha256": "389761ae60ecf1d63f662181b49adf4230037f4ddaff8a70625262f54503b511",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=QMrTbabM_T0": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/240428 The Shocking Effects of 500 Days Without Alcohol.md",
+      "sha256": "18fcdc468475035540931e9a22d133c14b7118321464f8a4a9243beda5b796e9",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=pzQ3IN6aiO8": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/240519 This Is Making Us Sick… Here’s How We Fix It.md",
+      "sha256": "cb152efd6c8382c72da79b2e511d574e91aadb36707342bbf81246822fb9a922",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=50-Gc320CNo": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/241027 Understanding the Most Anxious Country in the World.md",
+      "sha256": "fec4b19f6864ddd73c045d536dd16d48c245df18eefe87467f0e0466625ed1d0",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=cuGhMYib8v0": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/241124 Life Lessons from Living Four Years in Solitude.md",
+      "sha256": "c2d731d71f625a7de7ad686ca21058e150bb181abbe3e9a825688e18c4d714b0",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=jV6zAxP0xyk": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/241210 Understanding the Most Alcoholic Country in the World.md",
+      "sha256": "f78fbf804e61b55e87956520bc407f38ce8f7a358501794dfcce44ade00b3c9c",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=d4-vCSSK93U": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/250720 马克·曼森，墨尔本现场演讲.md",
+      "sha256": "562ba5d849936ed108a2188227ba4e52bd46633f13b5200ca95e7af577728b1a",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=EGHF0cPgV1k": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/260125 我与酒精的复杂关系.md",
+      "sha256": "bd4e8bec29b1dfec156a6ee92b6d4aab5601d693bced1bb6b572e6fada569fe1",
+      "atoms": 1
+    },
+    "https://www.youtube.com/watch?v=AUAHkhOldx8": {
+      "source_path": "youtube_transcript/❶ 视频转录11 人工智能、科技与自我提升/251109 How You Can Use ChatGPT to Change Your Life.md",
+      "sha256": "9c9628eb4a9cc3197b365afac8688e7abc4c2648c1586bb0f934aed30fdd5f51",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=E0N-MO0eo2g": {
+      "source_path": "youtube_transcript/❶ 视频转录11 人工智能、科技与自我提升/251207 我创建了一个AI来尝试修复自助行业.md",
+      "sha256": "d2f25352b3f6020f8792e457b959c26a95fc93e5dd94d601a64269a58fa53bfa",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=EaFhlWqhqvw": {
+      "source_path": "youtube_transcript/❶ 视频转录11 人工智能、科技与自我提升/260513 How AI is Destroying Your Brain.md",
+      "sha256": "faa3e835d1e8d3d390d690e93be0431d2834570a16c412b193e259a2fc154511",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=rHNnIn0-7bE": {
+      "source_path": "youtube_transcript/❶ 视频转录11 人工智能、科技与自我提升/260527 How to Use AI to Improve Yourself So Much it Will Scare People.md",
+      "sha256": "de7f9148d279b114e5867189814cbdd205c4a8f34fbaf45f43f2a64d8ae4033c",
+      "atoms": 2
+    },
+    "https://www.youtube.com/watch?v=FqiRxOirFyY": {
+      "source_path": "youtube_transcript/❶ 视频转录11 人工智能、科技与自我提升/260927 每个人都应该知道的 33 件事.md",
+      "sha256": "e9a21dbd33622c244b34f052c9a32e906123e5d7e7dcc784281191b1782a219d",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=5RV2apS4g4A": {
+      "source_path": "youtube_transcript/❶ 视频转录03 关系、约会、友谊与边界/261111 一句问题，让操控者现出原形.md",
+      "sha256": "a0b0b0d1028e1b15ef6bf5b6cba245ab2ee408604abe7426304c5152bcf9b5e1",
+      "atoms": 36
+    },
+    "https://www.youtube.com/watch?v=bQ6HVg_RbnE": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261104 如何识破操控行为：一次讲透.md",
+      "sha256": "2992f01bde73b2b3be3aa1c5670d8e1c86faa3ff0226af6e1a8980e241dc7305",
+      "atoms": 192
+    },
+    "https://www.youtube.com/watch?v=s7Z15CHIXpI": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261106 为什么所有人都在操控（也包括你）.md",
+      "sha256": "e6b0f820a2709014af91cbf6d9555b481dafb5be635eaceae33e9013fe42c958",
+      "atoms": 48
+    },
+    "https://www.youtube.com/watch?v=9WAtNWgc9Cc": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261115 为什么年纪越大，时间过得越快.md",
+      "sha256": "20d4c953fbb88b24671bb5d4a5ba0a59a01690ed525cf621a9157ee686d0380f",
+      "atoms": 3
+    },
+    "https://www.youtube.com/watch?v=6pwPQ4DGNYk": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261118 每天都在被用的黑暗心理操控术.md",
+      "sha256": "63454857490d09d3797ba0b9e0b1c3c7b4b1a48232a963acd9201a037d456c81",
+      "atoms": 45
+    },
+    "https://www.youtube.com/watch?v=jzFHkViEOEU": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261119 边玩边讲：为什么GTA对你的大脑有好处.md",
+      "sha256": "0fb9432eb726b6b1ee6f71e7b9100e99805d3f864bd3be045d00093d11bef207",
+      "atoms": 16
+    },
+    "https://www.youtube.com/watch?v=Wqq7CnkwCRE": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261028 为什么-从错误中学习-是句糟糕的建议.md",
+      "sha256": "606e499a7778536f370e3b24d9f7c10a64e250221d78df8a4e15a7693beec73a",
+      "atoms": 41
+    },
+    "https://www.youtube.com/watch?v=8o4FwiST_Uo": {
+      "source_path": "youtube_transcript/❶ 视频转录08 人生建议、成熟与个人成长/261125 如何让自己无法被操纵.md",
+      "sha256": "77000a8a863600fff3369993ea627d646977815cf9e75f30a5b27df395b5251e",
+      "atoms": 28
+    },
+    "https://www.youtube.com/watch?v=10QFfl3GipI": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/261108 一旦你掌握了跟任何人聊天的技巧，人生就轻松多了.md",
+      "sha256": "8b27be467862b12041a1a1715614ed2f63f62a4a9694e648eb63e7744c61d93f",
+      "atoms": 13
+    },
+    "https://www.youtube.com/watch?v=U_p0x0IG-hk": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/261122 那些与家人断绝关系的人，是什么心理？.md",
+      "sha256": "e680d088fdfbbc6922168772138fe11cecfc451e9ca403cf61d31e35222569f0",
+      "atoms": 15
+    },
+    "https://www.youtube.com/watch?v=vKNzhH50wQ8": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/261202 家庭难题，有解了.md",
+      "sha256": "181ca44687d6f5733ec4524e62660bb012c58bb13cb26095bb2fe8135070d0b2",
+      "atoms": 130
+    }
+  }
+}
