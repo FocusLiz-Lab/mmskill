@@ -805,6 +805,16 @@
       "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/261202 家庭难题，有解了.md",
       "sha256": "181ca44687d6f5733ec4524e62660bb012c58bb13cb26095bb2fe8135070d0b2",
       "atoms": 130
+    },
+    "https://www.youtube.com/watch?v=rHyFrkaWspY": {
+      "source_path": "youtube_transcript/❶ 视频转录06 生产力、专注与自律/261206 花我20年才领悟的道理，12分钟讲给你听.md",
+      "sha256": "bee9243928aa0c289afdae55880532f473282d87d494e18b0b45cce9ee4b5db5",
+      "atoms": 8
+    },
+    "https://www.youtube.com/watch?v=jB1izcYGVUM": {
+      "source_path": "youtube_transcript/❶ 视频转录10 社会文化、健康与生活方式/261209 为什么大多数育儿建议都错得离谱.md",
+      "sha256": "a34dfe4ba471a8f2767d7f106eb80a60cc8b002ce51e5c7f7cc9543bb4c57620",
+      "atoms": 28
     }
   }
 }
